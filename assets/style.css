@@ -1,0 +1,382 @@
+:root {
+    --cc-font-family: Inter, sans-serif;
+    --cc-toggle-on-bg: #2FBA34 !important;
+    --cc-btn-primary-bg: #1766B1;
+    --cc-btn-primary-hover-bg: #12519A;
+    --cc-toggle-off-bg: #8a949c !important;
+    --cc-toggle-readonly-bg: #d0d4d9 !important;
+}
+
+#cc-main .cm {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14) !important;
+}
+
+#cc-main .cm__body {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+#cc-main .cm__footer {
+    display: flex !important;
+    justify-content: center !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin-top: 15px !important;
+}
+
+#cc-main .cm .cm__btn[data-role="show"] {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #555555 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-decoration: underline !important;
+    
+    width: auto !important;
+    height: auto !important;
+    min-height: auto !important;
+    padding: 8px 0 !important;
+    margin-top: 12px !important;
+    flex: initial !important;
+}
+
+#cc-main .cm .cm__btn[data-role="show"]:hover {
+    color: #333333 !important;
+    text-decoration: none !important;
+    background: transparent !important;
+}
+
+#cc-main .cm .cm__btn[data-role="show"]:focus,
+#cc-main .cm .cm__btn[data-role="show"]:focus-visible,
+#cc-main .cm .cm__btn[data-role="show"]:active {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: transparent !important;
+}
+
+
+#cc-main .pm__body {
+    max-height: calc(85vh - 150px) !important; 
+    overflow-y: auto !important;
+}
+
+
+.wp-cookie-consent-document {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: inherit;
+    line-height: 1.6;
+    font-size: 15px;
+    
+    --dark: #212529;
+    --primary: #0559C3;
+    --light: #ffffff;
+    --space-xs: 8px;
+    --space-s: 16px;
+    --space-m: 24px;
+    --space-l: 32px;
+    --space-xl: 48px;
+    --space-3xl: 64px;
+    --text-m: 16px;
+    --text-l: 24px;
+}
+
+.wp-cookie-consent-document h2,
+.wp-cookie-consent-document h3,
+.wp-cookie-consent-document h4,
+.wp-cookie-consent-document h5,
+.wp-cookie-consent-document h6 {
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: var(--space-s);
+}
+
+.wp-cookie-consent-document h2 {
+    font-size: var(--text-l);
+}
+
+.wp-cookie-consent-document h3 {
+    font-size: var(--text-l);
+}
+
+.wp-cookie-consent-document h4,
+.wp-cookie-consent-document h5,
+.wp-cookie-consent-document h6 {
+    font-size: var(--text-m);
+}
+
+.wp-cookie-consent-document p {
+    margin-bottom: var(--space-s);
+}
+
+.wp-cookie-consent-document .wp-cc-section-description {
+    margin-bottom: 0 !important;
+}
+
+.wp-cookie-consent-document p strong {
+    color: var(--dark);
+}
+
+.wp-cookie-consent-document p a strong {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+.wp-cookie-consent-document p a {
+    color: var(--primary);
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color .2s ease;
+}
+
+.wp-cookie-consent-document p a:hover,
+.wp-cookie-consent-document p a:focus {
+    color: var(--primary);
+}
+
+.wp-cookie-consent-document a {
+    color: var(--primary);
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color .2s ease;
+}
+
+.wp-cookie-consent-document a:hover,
+.wp-cookie-consent-document a:focus {
+    color: var(--primary);
+}
+
+.wp-cookie-consent-document ul,
+.wp-cookie-consent-document ol {
+    margin: var(--space-m) 0;
+}
+
+.wp-cookie-consent-document ul li:not(:last-child),
+.wp-cookie-consent-document ol li:not(:last-child) {
+    margin-bottom: 8px;
+}
+
+.wp-cookie-consent-document figure {
+    margin-bottom: var(--space-l);
+}
+
+.wp-cookie-consent-document figure:has(figcaption) figcaption {
+    margin-top: var(--space-xs);
+    color: var(--dark);
+}
+
+.wp-cookie-consent-document blockquote.wp-block-quote {
+    font-family: inherit;
+    font-size: var(--text-l);
+    text-align: center;
+    font-weight: 600;
+    color: var(--light);
+    border: none;
+    background-color: var(--dark);
+    padding: var(--space-3xl) var(--space-xl);
+    margin-bottom: var(--space-l);
+}
+
+.wp-cookie-consent-document blockquote.wp-block-quote cite {
+    margin: 0;
+    color: var(--dark);
+    opacity: 1;
+    text-align: center;
+    text-transform: inherit;
+}
+
+@media (max-width: 767px) {
+    .wp-cookie-consent-document blockquote.wp-block-quote {
+        padding: var(--space-3xl) var(--space-l);
+    }
+}
+
+.wp-cookie-consent-document .subtitle {
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+.wp-cc-cookie-section {
+    margin-bottom: 24px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.wp-cc-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-bottom: 1px solid #dee2e6;
+}
+
+.wp-cc-section-header h4 {
+    margin: 0 !important;
+    font-size: 16px;
+    font-weight: 600;
+    color: #212529;
+}
+
+.wp-cc-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 16px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.wp-cc-badge-necessary {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.wp-cc-badge-analytics {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+.wp-cc-badge-marketing {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.wp-cc-section-description {
+    padding: 10px 16px;
+    margin: 0;
+    font-size: 12px;
+    color: #495057;
+    background: #f8f9fa;
+    border-bottom: none;
+    line-height: 1.4;
+}
+
+.wp-cc-cookie-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    background: #fff;
+    margin-top: 0;
+}
+
+.wp-cc-cookie-table thead {
+    background: #f8f9fa;
+}
+
+.wp-cc-cookie-table th {
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: middle;
+    font-weight: 600;
+    font-size: 11px;
+    color: #495057;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.wp-cc-cookie-table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s ease;
+}
+
+.wp-cc-cookie-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.wp-cc-cookie-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.wp-cc-cookie-table td {
+    padding: 8px 12px;
+    font-size: 12px;
+    color: #212529;
+    vertical-align: top;
+    line-height: 1.4;
+}
+
+.wp-cc-cookie-table td:first-child {
+    font-weight: 500;
+}
+
+.wp-cc-cookie-table td code {
+    background: #f1f3f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', monospace;
+    font-size: 11px;
+    color: #212529;
+    border: 1px solid #e9ecef;
+}
+
+.wp-cc-cookie-table td:nth-child(2) {
+    color: #6c757d;
+    font-weight: 500;
+    white-space: nowrap;
+    width: 90px;
+    font-size: 11px;
+}
+
+.wp-cc-cookie-table td:nth-child(3) {
+    color: #495057;
+    line-height: 1.4;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .wp-cc-section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .wp-cc-section-header h3 {
+        font-size: 18px;
+    }
+
+    .wp-cc-section-description {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+
+    .wp-cc-cookie-section {
+        margin-bottom: 30px;
+    }
+
+    .wp-cc-cookie-table {
+        font-size: 13px;
+    }
+
+    .wp-cc-cookie-table th {
+        padding: 12px 16px;
+        font-size: 11px;
+    }
+
+    .wp-cc-cookie-table td {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+
+    .wp-cc-cookie-table td code {
+        font-size: 12px;
+        padding: 3px 6px;
+    }
+
+    .wp-cc-cookie-table td:nth-child(2) {
+        width: 100px;
+        font-size: 12px;
+    }
+}
